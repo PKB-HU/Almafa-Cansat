@@ -1,0 +1,11 @@
+Comment,Designator,Footprint,LCSC,Quantity
+5V_2.5A_STEP-DOWN,U3,MODULE_5V_2.5A_STEP-DOWN_D24V22F5,,1
+servos,J1,SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,,1
+5V_2.5A_STEP-DOWN,U2,MODULE_5V_2.5A_STEP-DOWN_D24V22F5,,1
+C_Polarized,C4,CP_Radial_D10.0mm_P5.00mm,,1
+SW_SPST,SW1,SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,,1
+5V_2.5A_STEP-DOWN,U1,MODULE_5V_2.5A_STEP-DOWN_D24V22F5,,1
+Fuse,F1,Fuse_1812_4532Metric,,1
+radio,J3,SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,,1
+"computer, sensors",J2,SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,,1
+Battery,BT1,SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm,,1

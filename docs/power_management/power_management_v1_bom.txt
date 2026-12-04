@@ -1,0 +1,80 @@
+POWER MANAGEMENT v1 - BILL OF MATERIALS (Digi-Key, ordering to Hungary)
+=======================================================================
+
+PARTS
+-----
+
+1) Step-down regulator module (U1, U2, U3)
+   Qty:        3
+   Part:       Pololu D24V22F5 (item 2858), 5V 2.5A step-down
+   Digi-Key:   2183-2858-ND   (Marketplace item, ships from Pololu)
+   Link:       https://www.digikey.com/product-detail/en/pololu-corporation/2858/2183-2858-ND/10451183
+   Notes:      Min input 5.3V, rising to ~5.8V at 2.5A output.
+               EN pin: leave unconnected (No Connect). Do NOT tie to GND.
+
+2) Battery pack (BT1)
+   Qty:        1
+   Part:       SparkFun PRT-11856, 7.4V 2.2Ah Li-ion pack, wire leads + connector
+   Digi-Key:   1568-11856-ND
+   Link:       https://www.digikey.com/en/products/detail/sparkfun-electronics/PRT-11856/5271296
+   Notes:      Lithium shipping notice. Stock/lead time not verified.
+               Check max continuous discharge current (worst case ~4A).
+               Easiest: cut connector off, clamp leads in the BT1 terminal.
+
+3) Fuse (F1)
+   Qty:        2 (1 spare)
+   Part:       Bel Fuse 0680L5000-05, 5A slow blow, 125V DC, 2410 SMD
+   Digi-Key:   5923-0680L5000-05CT-ND (cut tape)
+   Link:       https://www.digikey.com/en/products/detail/bel-fuse-inc/0680L5000-05/10440930
+   Notes:      Footprint must be 2410 - download the footprint from the
+               "EDA/CAD Models" link on the Digi-Key page and replace F1's
+               current footprint before ordering the PCB.
+
+4) Bulk capacitor (C4)
+   Qty:        1 (+1 spare optional)
+   Part:       Panasonic EEU-FR1E471, 470uF 25V, radial
+   Digi-Key:   P14419-ND
+   Link:       https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1E471/2433553
+   Notes:      10 mm diameter, 5 mm lead pitch, seated height up to 14 mm.
+               Matches the C4 footprint on the board. Observe polarity.
+
+5) Screw terminals (BT1, SW1, J1, J2, J3)
+   Qty:        5
+   Part:       Phoenix Contact 1729128 (MKDSN 1,5/2-5,08), 2-pos, 5.08 mm pitch
+   Digi-Key:   277-1247-ND
+   Link:       https://www.digikey.com/en/products/detail/phoenix-contact/1729128/260615
+   Notes:      Check the board footprints say P5.08mm. Pin spacing in the
+               screenshot measured closer to 6 mm.
+
+6) Power switch (SW1, panel mount, wired to SW1 terminal)
+   Qty:        1
+   Part:       Electroswitch 7205D, SPST toggle, solder lug, 20A 125V AC
+   Digi-Key:   451-1169-ND
+   Link:       https://www.digikey.com/en/products/detail/electroswitch/7205D/2679552
+
+OPTIONAL
+--------
+   M2 screws, nuts and standoffs for the module mounting holes.
+   Module pin headers are included with the Pololu board.
+
+
+ORDERING TO HUNGARY (digikey.hu)
+--------------------------------
+- Free shipping on orders of 28,000 Ft or more; 6,000 Ft below that.
+  Delivery typically ~3 days.
+- Pololu modules are Marketplace items: shipped separately by the seller
+  with their own shipping fee; duty, customs and VAT payable on delivery.
+- Links above are the verified product pages from other Digi-Key regional
+  sites. digikey.hu uses the same product IDs; check "Add to cart" on each
+  page for stock and HU shipping.
+
+
+CHECK BEFORE ORDERING
+---------------------
+1. F1 footprint: switch to 2410 (see item 3).
+2. Terminal pitch: confirm P5.08mm footprints on BT1, SW1, J1-J3.
+3. Battery: confirm stock, max discharge current, connector type.
+4. Low-battery margin: Pololu needs ~5.8V in at 2.5A out; a 2S pack's
+   protection often cuts at ~6.0V. Add a battery-voltage warning ~6.6V.
+5. Both GND pads of each Pololu footprint must be on the GND net.
+6. Stock and HUF prices: check on digikey.hu.
