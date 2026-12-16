@@ -4,7 +4,7 @@ https://www.cansatverseny.hu/szabalyzat
 
 vízcseppel kiszámoljuk a gyorsulást, irányt stb (a vízcseppnek a alakváltozásából) vagy ha nem megy, akkor a vízcsepp alakjának a változását nézzük
 
-Buborékok viselkedése (kb lávalámpa hogyan viselkedik a cansatban)
+Buborékok viselkedése (vagy pl egy lávalámpa hogyan viselkedik a cansatban)
 
-Kristálynövekedés
+Kristálynövekedés valahogy a G változástól
 
