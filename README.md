@@ -1,5 +1,16 @@
 https://www.cansatverseny.hu/szabalyzat
 
+VÁLASZTOTT : Membrán deformációja nyomáskülönbség hatására
+
+Egy kis, rugalmas membránnal elválasztott kamrában nyomáskülönbséget hoztok létre. A membrán deformációját optikailag követitek.
+
+
+
+
+
+
+
+
 A — pörgésmérés folyadékfelszínnel: Egy részben töltött átlátszó cellában a folyadék felszíne a CanSat pörgése miatt parabolává görbül. A perem és a közép közötti szintkülönbségből a szögsebesség közvetlenül számolható — 2 fordulat/s-nál egy 40 mm-es cellában ez kb. 3 mm, bőven mérhető. Mellette az IMU giroszkópja függetlenül ugyanezt méri, így a két eredmény egymást hitelesíti.
 
 
@@ -36,4 +47,6 @@ Egy lezárt cellában kis mennyiségű ferrofluidot helyeztek el. Egy mágnes se
 U — Membrán deformációja nyomáskülönbség hatására
 
 Egy kis, rugalmas membránnal elválasztott kamrában nyomáskülönbséget hoztok létre. A membrán deformációját optikailag követitek.
+
+
 
